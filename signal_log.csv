@@ -1,3 +1,4 @@
 time,price,sma20,sma50,rsi14,signal,reason,ev_net,p,b,samples,event,pnl_pct
 2026-12-08 23:12 UTC,47506.42,56188.26,67774.99,25.92,ATTESA,RSI in ipervenduto ma le medie mobili non confermano ancora.,-0.158,0.297,2.00,212,,
 2026-12-08 23:47 UTC,47420.51,56183.97,67773.27,25.65,ATTESA,RSI in ipervenduto ma le medie mobili non confermano ancora.,-0.158,0.297,2.00,212,,
+2026-12-08 23:57 UTC,47249.84,56175.44,67769.86,25.47,ATTESA,RSI in ipervenduto ma le medie mobili non confermano ancora.,-0.158,0.297,2.00,212,,
