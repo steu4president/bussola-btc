@@ -6,3 +6,4 @@ time,price,sma20,sma50,rsi14,signal,reason,ev_net,p,b,samples,event,pnl_pct
 2026-12-09 00:04 UTC,47385.16,56182.20,67772.56,25.61,ATTESA,RSI in ipervenduto ma le medie mobili non confermano ancora.,-0.158,0.297,2.00,212,,
 2026-12-08 00:00 UTC,47328.08,56236.67,67839.62,25.38,ATTENDI,Tendenza ribassista: non comprare. Il segnale di acquisto scatterebbe sopra $76.921.,-0.033,0.339,2.00,351,,
 2026-12-08 00:00 UTC,47328.08,56236.67,67839.62,25.38,ATTENDI,Tendenza ribassista: non comprare. Il segnale di acquisto scatterebbe sopra $76.921.,-0.033,0.339,2.00,351,,
+2026-12-09 00:00 UTC,50433.05,55658.98,67187.72,34.49,ATTENDI,Tendenza ribassista: non comprare. Il segnale di acquisto scatterebbe sopra $76.631.,-0.033,0.339,2.00,351,,
