@@ -25,3 +25,4 @@ time,price,sma20,sma50,rsi14,signal,reason,ev_net,p,b,samples,event,pnl_pct
 2026-12-24 00:00 UTC,49212.94,46567.88,57196.63,47.31,ATTENDI,Tendenza ribassista: non comprare. Il segnale di acquisto scatterebbe sopra $71.719.,0.058,0.369,2.00,574,,
 2026-12-25 00:00 UTC,49907.12,46909.30,56673.01,49.14,ATTENDI,Tendenza ribassista: non comprare. Il segnale di acquisto scatterebbe sopra $71.448.,0.055,0.368,2.00,573,,
 2026-12-26 00:00 UTC,49345.75,47055.15,56143.05,47.70,ATTENDI,Tendenza ribassista: non comprare. Il segnale di acquisto scatterebbe sopra $71.169.,0.051,0.367,2.00,572,,
+2026-12-27 00:00 UTC,49282.20,47147.85,55611.34,47.53,ATTENDI,Tendenza ribassista: non comprare. Il segnale di acquisto scatterebbe sopra $70.844.,0.048,0.366,2.00,571,,
